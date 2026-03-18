@@ -1,0 +1,10 @@
+boston_houses_project/data
+boston_houses_project/data/raw
+boston_houses_project/data/staging
+boston_houses_project/pipeline
+boston_houses_project/warehouse
+boston_houses_project/requirements.txt
+boston_houses_project/README.md
+boston_houses_project/pipeline/ingest.py
+boston_houses_project/pipeline/transform.py
+boston_houses_project/pipeline/quality.py
